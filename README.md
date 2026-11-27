@@ -9,7 +9,7 @@ Atualmente estou estudando no **IFNMG - Campus Montes Claros**, no curso **Técn
 - Ferramentas como Git e GitHub
 
 ### 📫 Contato:
-pedrog.lopespinheiro@gmmail.com
+pedro.glopespinheiro@gmmail.com
 
 https://www.linkedin.com/in/pedro-gonçalves-lopes-pinheiro/
 
